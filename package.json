@@ -1,14 +1,16 @@
 {
   "name": "my-sanity-template",
+  "private": true,
   "scripts": {
     "dev": "npm-run-all --parallel dev:*",
-    "dev:frontend": "cd frontend && npm run dev",
+    "dev:web": "cd web && npm run dev",
     "dev:studio": "cd studio && npm run dev",
+    "build": "cd web && npm run build",
     "deploy:studio": "cd studio && sanity deploy",
     "validate": "sanity-template-validate"
   },
   "workspaces": [
-    "frontend",
+    "web",
     "studio"
   ],
   "devDependencies": {
