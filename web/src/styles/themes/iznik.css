@@ -1,0 +1,116 @@
+/*
+ * Theme: Iznik Blue ("daylight tile")
+ * The primary mood. `:root` carries it so the server-rendered page is already correct
+ * before hydration — no flash of unstyled theme.
+ *
+ * The HeroUI variables at the bottom of the block are mapped from the same tokens so
+ * any HeroUI component inherits the system instead of shipping its own palette.
+ */
+
+:root,
+[data-theme="iznik"] {
+  color-scheme: light;
+
+  /* Palette */
+  --k-bg: #faf6ed;
+  --k-surface: #ffffff;
+  --k-surface-2: #f1e8d8;
+  --k-fg: #101b2b;
+  --k-muted: #6b6357;
+  --k-border: #e2d6c0;
+  --k-accent: #1b4c8c;
+  --k-deep: #0e2a4a;
+  --k-teal: #2c9c9a;
+  --k-tomato: #c0432e;
+  --k-brass: #b07830;
+  --k-cream: #f6ebda;
+
+  /* Cultural band (kilim / tibeb) */
+  --k-kilim-red: #c8342b;
+  --k-kilim-saffron: #e0a83c;
+  --k-kilim-blue: #1f5aa6;
+
+  /* Fonts */
+  --k-body-font: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --k-display-font: var(--font-fraunces), "Iowan Old Style", Georgia, serif;
+
+  /* HeroUI bridge */
+  --background: var(--k-bg);
+  --background-secondary: var(--k-surface-2);
+  --foreground: var(--k-fg);
+  --surface: var(--k-surface);
+  --surface-foreground: var(--k-fg);
+  --surface-secondary: var(--k-surface-2);
+  --surface-secondary-foreground: var(--k-fg);
+  --surface-tertiary: #e9dfcc;
+  --surface-tertiary-foreground: var(--k-fg);
+  --overlay: var(--k-surface);
+  --overlay-foreground: var(--k-fg);
+  --accent: var(--k-accent);
+  --accent-foreground: #ffffff;
+  --focus: var(--k-accent);
+  --muted: var(--k-muted);
+  --border: var(--k-border);
+  --separator: var(--k-border);
+  --default: var(--k-surface-2);
+  --default-foreground: var(--k-fg);
+  --field-background: var(--k-surface);
+  --field-foreground: var(--k-fg);
+  --field-placeholder: var(--k-muted);
+  --scrollbar: var(--k-border);
+  --segment: var(--k-surface);
+  --segment-foreground: var(--k-fg);
+  --success: var(--k-teal);
+  --success-foreground: #ffffff;
+  --danger: var(--k-tomato);
+  --danger-foreground: #ffffff;
+  --warning: var(--k-brass);
+  --warning-foreground: #ffffff;
+  --radius: 0.25rem;
+  --field-radius: 0.5rem;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+/*
+ * Theme: Copper & Char ("firelight") — the dark twin.
+ * Defined now so the token contract is complete; the homepage ships light-only,
+ * so nothing here is rendered yet.
+ */
+[data-theme="char"] {
+  color-scheme: dark;
+
+  --k-bg: #0c0b0a;
+  --k-surface: #16130f;
+  --k-surface-2: #1f1a15;
+  --k-fg: #f3eadc;
+  --k-muted: #a09485;
+  --k-border: #332a22;
+  --k-accent: #c2703c;
+  --k-deep: #17110d;
+  --k-teal: #6fb3ad;
+  --k-tomato: #e2571e;
+  --k-brass: #d8a860;
+  --k-cream: #f3eadc;
+
+  --background: var(--k-bg);
+  --background-secondary: var(--k-surface-2);
+  --foreground: var(--k-fg);
+  --surface: var(--k-surface);
+  --surface-foreground: var(--k-fg);
+  --surface-secondary: var(--k-surface-2);
+  --surface-secondary-foreground: var(--k-fg);
+  --overlay: var(--k-surface);
+  --overlay-foreground: var(--k-fg);
+  --accent: var(--k-accent);
+  --accent-foreground: #14100c;
+  --focus: var(--k-brass);
+  --muted: var(--k-muted);
+  --border: var(--k-border);
+  --separator: var(--k-border);
+  --default: var(--k-surface-2);
+  --default-foreground: var(--k-fg);
+  --field-background: var(--k-surface-2);
+  --field-foreground: var(--k-fg);
+  --field-placeholder: var(--k-muted);
+  --scrollbar: var(--k-border);
+}
