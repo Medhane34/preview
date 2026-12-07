@@ -73,8 +73,10 @@
 
 /*
  * Theme: Copper & Char ("firelight") — the dark twin.
- * Defined now so the token contract is complete; the homepage ships light-only,
- * so nothing here is rendered yet.
+ * The header's theme switch writes `data-theme="char"` on <html>, and every token
+ * below repaints the same page: surfaces, ink, accents and the HeroUI bridge.
+ * The token contract mirrors the daylight block exactly, so no component needs a
+ * dark-mode specific class.
  */
 [data-theme="char"] {
   color-scheme: dark;
@@ -92,6 +94,16 @@
   --k-brass: #d8a860;
   --k-cream: #f3eadc;
 
+  /* Cultural band (kilim / tibeb) — same weave, dimmed for firelight */
+  --k-kilim-red: #d6503f;
+  --k-kilim-saffron: #d9a24a;
+  --k-kilim-blue: #4a7fb5;
+
+  /* Fonts */
+  --k-body-font: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --k-display-font: var(--font-fraunces), "Iowan Old Style", Georgia, serif;
+
+  /* HeroUI bridge */
   --background: var(--k-bg);
   --background-secondary: var(--k-surface-2);
   --foreground: var(--k-fg);
@@ -99,6 +111,8 @@
   --surface-foreground: var(--k-fg);
   --surface-secondary: var(--k-surface-2);
   --surface-secondary-foreground: var(--k-fg);
+  --surface-tertiary: #241e18;
+  --surface-tertiary-foreground: var(--k-fg);
   --overlay: var(--k-surface);
   --overlay-foreground: var(--k-fg);
   --accent: var(--k-accent);
@@ -113,4 +127,15 @@
   --field-foreground: var(--k-fg);
   --field-placeholder: var(--k-muted);
   --scrollbar: var(--k-border);
+  --segment: var(--k-surface-2);
+  --segment-foreground: var(--k-fg);
+  --success: var(--k-teal);
+  --success-foreground: #0c0b0a;
+  --danger: var(--k-tomato);
+  --danger-foreground: #0c0b0a;
+  --warning: var(--k-brass);
+  --warning-foreground: #14100c;
+  --radius: 0.25rem;
+  --field-radius: 0.5rem;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }

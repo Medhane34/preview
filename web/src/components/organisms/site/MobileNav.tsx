@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 
 import { Button } from "@/components/atoms/Button";
+import { ThemeSwitch } from "@/components/ui/shared/ThemeSwitch";
 import { cn } from "@/lib/cn";
 import { navLinks, site } from "@/lib/content/home";
 
@@ -171,6 +172,13 @@ export function MobileNav() {
               <Button href="#reserve" size="lg" className="w-full" onClick={() => close()}>
                 Reserve a Table
               </Button>
+
+              <div className="flex items-center justify-between gap-4 border-t border-line pt-4">
+                <span className="font-sans text-[0.58rem] uppercase tracking-[0.22em] text-muted">
+                  Appearance
+                </span>
+                <ThemeSwitch withLabel />
+              </div>
               <div className="flex flex-col items-start gap-1.5 font-sans text-[0.86rem] text-ink/70">
                 <a href={site.phoneHref} className="transition-colors hover:text-cobalt">
                   {site.phone}

@@ -8,6 +8,7 @@ import { Rosette } from "@/components/atoms/PatternRule";
 import { PageContainer } from "@/components/layouts/PageContainer";
 import { NavLink } from "@/components/molecules/NavLink";
 import { MobileNav } from "@/components/organisms/site/MobileNav";
+import { ThemeSwitch } from "@/components/ui/shared/ThemeSwitch";
 import { navLinks, site } from "@/lib/content/home";
 import { cn } from "@/lib/cn";
 
@@ -103,6 +104,7 @@ export function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-2 sm:gap-4">
+          <ThemeSwitch className="hidden sm:inline-flex" />
           <a
             href={site.phoneHref}
             className="hidden font-sans text-[0.72rem] uppercase tracking-[0.18em] text-ink/55 transition-colors hover:text-ink lg:block"
